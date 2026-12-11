@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ta Bonne Mine – Les Petits Curionautes, livres éducatifs 6-11 ans</title>
+<meta name="description" content="Les Petits Curionautes : 18 documentaires illustrés à imprimer pour les 6-11 ans. Explore, colorie, comprends ! Téléchargez aussi gratuitement le petit carnet de Pépite.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Ta Bonne Mine">
+<meta property="og:title" content="Ta Bonne Mine – Les Petits Curionautes, livres éducatifs 6-11 ans">
+<meta property="og:description" content="18 documentaires illustrés à imprimer pour les 6-11 ans, avec Nora, Malo, Zoé et Pépite. Explore, colorie, comprends !">
+<meta property="og:url" content="https://tabonnemine.fr/">
+<meta property="og:image" content="https://tabonnemine.fr/images/og_image.jpg">
+<link rel="canonical" href="https://tabonnemine.fr/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--encre:#28344A;--creme:#FFF9EF;--menthe:#BCE5D3;--lilas:#D9CCF3;--peche:#FFC5AD;--jaune:#FFE59A;--blanc:#fff;--r:24px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;font-family:"Fredoka",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--encre);background:var(--creme);font-size:1.0625rem;line-height:1.55;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{line-height:1.15;margin:0 0 .5em;font-weight:700}
+h2{font-size:clamp(1.7rem,5.5vw,2.6rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;font:600 1.08rem/1.2 "Fredoka",sans-serif;text-decoration:none;padding:.95em 1.6em;border-radius:999px;background:var(--encre);color:var(--creme);box-shadow:0 5px 0 rgba(40,52,74,.25);transition:transform .15s,box-shadow .15s;text-align:center}
+.btn:hover,.btn:focus-visible{transform:translateY(-2px);box-shadow:0 7px 0 rgba(40,52,74,.25)}
+.btn.clair{background:var(--blanc);color:var(--encre);border:2px solid var(--encre)}
+.btn.off{background:transparent;color:var(--encre);border:2px dashed var(--encre);box-shadow:none;cursor:default}
+.btn.off:hover{transform:none}
+.pastille{display:inline-block;font-weight:600;font-size:.9rem;padding:.35em .9em;border-radius:999px;background:var(--lilas);margin-bottom:.9rem}
+section{padding:3.5rem 0}
+/* En-tête */
+header{position:sticky;top:0;z-index:10;background:rgba(255,249,239,.94);backdrop-filter:blur(8px);border-bottom:2px solid rgba(40,52,74,.08)}
+.barre{display:flex;align-items:center;justify-content:space-between;gap:.75rem;min-height:64px}
+.logo{display:flex;align-items:center;gap:.5rem;text-decoration:none;font-weight:700;font-size:1.15rem;flex-shrink:0}
+.logo img{width:46px;height:46px}
+nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+nav a{display:block;text-decoration:none;font-weight:500;font-size:.92rem;padding:.45em .7em;border-radius:999px}
+nav a:hover,nav a:focus-visible{background:var(--menthe)}
+@media (max-width:420px){.logo span{display:none}nav a{font-size:.88rem;padding:.45em .55em}}
+/* Héro */
+.hero{background:linear-gradient(180deg,var(--creme) 0%,var(--jaune) 100%);padding:2.5rem 0 0;overflow:hidden;position:relative}
+.hero .wrap{display:grid;gap:1.5rem;text-align:center}
+.hero h1{font-size:clamp(2.3rem,9vw,4.2rem);margin-bottom:.3em}
+.hero .sous{font-size:1.15rem;max-width:34ch;margin-inline:auto}
+.signature{display:inline-block;font-weight:700;font-size:1.2rem;background:var(--blanc);padding:.45em 1.1em;border-radius:999px;transform:rotate(-2deg);margin-bottom:1.3rem;box-shadow:0 3px 0 rgba(40,52,74,.12)}
+.bande{display:flex;justify-content:center;align-items:flex-end;gap:0;margin-top:.5rem;position:relative}
+.bande img{height:clamp(170px,42vw,330px);width:auto}
+.bande .pepite{height:clamp(80px,19vw,150px);align-self:flex-start;margin-top:.5rem}
+.bande .m{margin-left:-4%;margin-right:-4%}
+.etoile{position:absolute;color:#fff;font-size:1.6rem;opacity:.9}
+/* Curionautes */
+.cartes{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;list-style:none;padding:0;margin:2rem 0 0}
+.perso{background:var(--blanc);border-radius:var(--r);padding:1.1rem .9rem 1.2rem;text-align:center;box-shadow:0 4px 0 rgba(40,52,74,.08)}
+.perso .fond{border-radius:18px;padding:.6rem .4rem 0;margin-bottom:.8rem;display:flex;justify-content:center;align-items:flex-end;height:180px}
+.perso .fond img{max-height:100%;width:auto}
+.perso h3{font-size:1.35rem;margin-bottom:.15em}
+.perso .age{font-size:.92rem;opacity:.75;margin-bottom:.5em}
+.perso blockquote{margin:0;font-weight:600;font-size:1.02rem}
+.f-menthe{background:var(--menthe)}.f-lilas{background:var(--lilas)}.f-peche{background:var(--peche)}.f-jaune{background:var(--jaune)}
+/* Tomes */
+#tomes{background:var(--blanc);border-radius:40px 40px 0 0}
+.infos{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0 2rem}
+.infos span{font-weight:600;padding:.5em 1em;border-radius:999px;font-size:.98rem}
+.grille{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem;list-style:none;padding:0;margin:0}
+.tome{display:flex;flex-direction:column;text-decoration:none;background:var(--creme);border-radius:20px;padding:.6rem .6rem .9rem;height:100%;transition:transform .15s}
+.tome:hover,.tome:focus-visible{transform:translateY(-4px) rotate(-.6deg)}
+.tome img{border-radius:12px;box-shadow:0 6px 14px rgba(40,52,74,.16);margin-bottom:.6rem}
+.tome .num{font-size:.82rem;font-weight:600;background:var(--jaune);align-self:flex-start;padding:.15em .7em;border-radius:999px;margin-bottom:.3rem}
+.tome .titre{font-weight:600;font-size:.98rem;line-height:1.3}
+.centre{text-align:center;margin-top:2.2rem}
+/* Carnet */
+#carnet{background:var(--menthe)}
+.duo{display:grid;gap:2rem;align-items:center}
+.duo .visuel img{border-radius:var(--r);box-shadow:0 10px 24px rgba(40,52,74,.18);margin-inline:auto;max-width:420px;width:100%}
+.liste{list-style:none;padding:0;margin:0 0 1.5rem}
+.liste li{padding-left:1.8rem;position:relative;margin-bottom:.45rem}
+.liste li::before{content:"★";position:absolute;left:0;color:#E8B400}
+.petit{font-size:.88rem;opacity:.8;margin-top:.9rem}
+/* Coloriages */
+#coloriages{background:var(--lilas)}
+.colos{display:grid;align-items:center;grid-template-columns:repeat(2,1fr);gap:1rem;list-style:none;padding:0;margin:1.5rem 0 0}
+.colos img{border-radius:14px;box-shadow:0 6px 14px rgba(40,52,74,.18)}
+/* Boutiques */
+#boutiques{background:var(--peche);text-align:center}
+.boutiques{display:grid;gap:1rem;margin:1.8rem auto 0;max-width:720px}
+.boutique{background:var(--blanc);border-radius:var(--r);padding:1.5rem}
+.boutique h3{font-size:1.4rem}
+.boutique p{margin-bottom:1.1rem}
+/* Pied */
+footer{background:var(--encre);color:var(--creme);padding:2.2rem 0;text-align:center;font-size:.95rem}
+footer img{width:70px;height:70px;margin:0 auto .8rem;background:var(--creme);border-radius:50%;padding:6px}
+footer a{color:var(--jaune)}
+footer p{margin:.3rem 0}
+/* Tablette / ordinateur */
+@media (min-width:700px){
+  section{padding:5rem 0}
+  .cartes{grid-template-columns:repeat(4,1fr)}
+  .grille{grid-template-columns:repeat(3,1fr)}
+  .colos{grid-template-columns:repeat(4,1fr)}
+  .boutiques{grid-template-columns:1fr 1fr}
+  .duo{grid-template-columns:1fr 1fr}
+}
+@media (min-width:980px){
+  .hero{padding-top:3.5rem}
+  .hero .wrap{grid-template-columns:1fr 1.1fr;text-align:left;align-items:end}
+  .hero .texte{padding-bottom:4rem}
+  .hero .sous{margin-inline:0}
+  .grille{grid-template-columns:repeat(6,1fr)}
+  .perso .fond{height:210px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+:focus-visible{outline:3px solid var(--encre);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap barre">
+    <a class="logo" href="#haut" aria-label="Ta Bonne Mine, retour en haut de la page"><img src="images/logo.webp" width="46" height="46" alt=""><span>Ta Bonne Mine</span></a>
+    <nav aria-label="Menu principal">
+      <ul>
+        <li><a href="#curionautes">Curionautes</a></li>
+        <li><a href="#carnet">Carnet gratuit</a></li>
+        <li><a href="#boutiques">Boutiques</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="haut">
+
+<section class="hero" aria-labelledby="titre-hero">
+  <span class="etoile" style="top:12%;left:6%" aria-hidden="true">✦</span>
+  <span class="etoile" style="top:30%;right:7%" aria-hidden="true">✦</span>
+  <div class="wrap">
+    <div class="texte">
+      <span class="pastille">Documentaires illustrés · 6-11 ans</span>
+      <h1 id="titre-hero">Les Petits Curionautes</h1>
+      <p class="signature">Explore, colorie, comprends&nbsp;!</p>
+      <p class="sous">18 aventures pour répondre aux grandes questions des enfants, avec des jeux, des coloriages et des expériences à faire en famille.</p>
+      <a class="btn" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">Découvrir sur Etsy →</a>
+    </div>
+    <div class="bande">
+      <img src="images/nora_salut.webp" width="297" height="520" alt="Nora, 9 ans, qui fait coucou">
+      <img class="m" src="images/malo_salut.webp" width="240" height="520" alt="Malo, 10 ans, qui fait coucou">
+      <img src="images/zoe_salut.webp" width="280" height="520" alt="Zoé, 8 ans, qui fait coucou">
+      <img class="pepite" src="images/pepite_bonjour.webp" width="420" height="402" alt="Pépite, la petite étoile jaune à sacoche lilas, qui dit bonjour">
+    </div>
+  </div>
+</section>
+
+<section id="curionautes" aria-labelledby="titre-curio">
+  <div class="wrap">
+    <span class="pastille">L'équipe</span>
+    <h2 id="titre-curio">Rencontrez les Curionautes</h2>
+    <p>Dans chaque tome, trois enfants curieux et une petite étoile partent à l'aventure pour comprendre le monde. Votre enfant les suit page après page&nbsp;: il observe, il note, il dessine… et il comprend.</p>
+    <ul class="cartes">
+      <li class="perso"><div class="fond f-peche"><img src="images/nora_loupe.webp" width="303" height="520" loading="lazy" alt="Nora observe avec sa loupe"></div>
+        <h3>Nora</h3><p class="age">9 ans · l'Observatrice</p><blockquote>« Regardons de plus près&nbsp;! »</blockquote></li>
+      <li class="perso"><div class="fond f-menthe"><img src="images/malo_carnet.webp" width="254" height="520" loading="lazy" alt="Malo écrit dans son carnet"></div>
+        <h3>Malo</h3><p class="age">10 ans · le Noteur de records</p><blockquote>« Je le note&nbsp;! »</blockquote></li>
+      <li class="perso"><div class="fond f-lilas"><img src="images/zoe_montre.webp" width="276" height="520" loading="lazy" alt="Zoé montre quelque chose du doigt"></div>
+        <h3>Zoé</h3><p class="age">8 ans · l'Artiste</p><blockquote>« Je vais le dessiner&nbsp;! »</blockquote></li>
+      <li class="perso"><div class="fond f-jaune"><img src="images/pepite_curieuse.webp" width="420" height="399" loading="lazy" alt="Pépite regarde à travers une loupe"></div>
+        <h3>Pépite</h3><p class="age">la petite étoile</p><blockquote>« Et si on allait voir&nbsp;? »</blockquote></li>
+    </ul>
+  </div>
+</section>
+
+<section id="tomes" aria-labelledby="titre-tomes">
+  <div class="wrap">
+    <span class="pastille">La collection</span>
+    <h2 id="titre-tomes">18 tomes pour 18 grandes questions</h2>
+    <div class="infos">
+      <span class="f-menthe">PDF à imprimer 5,90&nbsp;€ sur Etsy</span>
+      <span class="f-lilas">Version papier bientôt sur Amazon</span>
+    </div>
+    <ul class="grille">
+        <li><a class="tome" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">
+          <img src="images/tome_01.webp" width="480" height="681" loading="lazy" alt="Couverture du tome 1 des Petits Curionautes : Et si on faisait le tour du Soleil ?">
+          <span class="num">Tome 1</span><span class="titre">Et si on faisait le tour du Soleil ?</span></a></li>
+        <li><a class="tome" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">
+          <img src="images/tome_02.webp" width="480" height="681" loading="lazy" alt="Couverture du tome 2 des Petits Curionautes : Qui se cache sous les feuilles du jardin ?">
+          <span class="num">Tome 2</span><span class="titre">Qui se cache sous les feuilles du jardin ?</span></a></li>
+        <li><a class="tome" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">
+          <img src="images/tome_03.webp" width="480" height="681" loading="lazy" alt="Couverture du tome 3 des Petits Curionautes : Où part l’eau quand la flaque disparaît ?">
+          <span class="num">Tome 3</span><span class="titre">Où part l’eau quand la flaque disparaît ?</span></a></li>
+        <li><a class="tome" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">
+          <img src="images/tome_04.webp" width="480" height="681" loading="lazy" alt="Couverture du tome 4 des Petits Curionautes : Comment une graine devient-elle géante ?">
+          <span class="num">Tome 4</span><span class="titre">Comment une graine devient-elle géante ?</span></a></li>
+        <li><a class="tome" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">
+          <img src="images/tome_05.webp" width="480" height="681" loading="lazy" alt="Couverture du tome 5 des Petits Curionautes : Qui croque qui dans la forêt ?">
+          <span class="num">Tome 5</span><span class="titre">Qui croque qui dans la forêt ?</span></a></li>
+        <li><a class="tome" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">
+          <img src="images/tome_06.webp" width="480" height="681" loading="lazy" alt="Couverture du tome 6 des Petits Curionautes : Qui vit tout au fond de la mer ?">
+          <span class="num">Tome 6</span><span class="titre">Qui vit tout au fond de la mer ?</span></a></li>
+        <li><a class="tome" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">
+          <img src="images/tome_07.webp" width="480" height="681" loading="lazy" alt="Couverture du tome 7 des Petits Curionautes : Où sont passés les dinosaures ?">
+          <span class="num">Tome 7</span><span class="titre">Où sont passés les dinosaures ?</span></a></li>
+        <li><a class="tome" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">
+          <img src="images/tome_08.webp" width="480" height="681" loading="lazy" alt="Couverture du tome 8 des Petits Curionautes : Pourquoi les volcans crachent-ils du feu ?">
+          <span class="num">Tome 8</span><span class="titre">Pourquoi les volcans crachent-ils du feu ?</span></a></li>
+        <li><a class="tome" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">
+          <img src="images/tome_09.webp" width="480" height="681" loading="lazy" alt="Couverture du tome 9 des Petits Curionautes : Que se passe-t-il sous ma peau ?">
+          <span class="num">Tome 9</span><span class="titre">Que se passe-t-il sous ma peau ?</span></a></li>
+        <li><a class="tome" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">
+          <img src="images/tome_10.webp" width="480" height="681" loading="lazy" alt="Couverture du tome 10 des Petits Curionautes : Pourquoi on ne peut pas jouer toute la nuit ?">
+          <span class="num">Tome 10</span><span class="titre">Pourquoi on ne peut pas jouer toute la nuit ?</span></a></li>
+        <li><a class="tome" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">
+          <img src="images/tome_11.webp" width="480" height="681" loading="lazy" alt="Couverture du tome 11 des Petits Curionautes : Pourquoi j’ai des papillons dans le ventre ?">
+          <span class="num">Tome 11</span><span class="titre">Pourquoi j’ai des papillons dans le ventre ?</span></a></li>
+        <li><a class="tome" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">
+          <img src="images/tome_12.webp" width="480" height="681" loading="lazy" alt="Couverture du tome 12 des Petits Curionautes : Tic-tac, quelle heure est-il ?">
+          <span class="num">Tome 12</span><span class="titre">Tic-tac, quelle heure est-il ?</span></a></li>
+        <li><a class="tome" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">
+          <img src="images/tome_13.webp" width="480" height="681" loading="lazy" alt="Couverture du tome 13 des Petits Curionautes : Où file ma tartine après la dernière bouchée ?">
+          <span class="num">Tome 13</span><span class="titre">Où file ma tartine après la dernière bouchée ?</span></a></li>
+        <li><a class="tome" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">
+          <img src="images/tome_14.webp" width="480" height="681" loading="lazy" alt="Couverture du tome 14 des Petits Curionautes : Qu’est-ce qu’on met dans une assiette arc-en-ciel ?">
+          <span class="num">Tome 14</span><span class="titre">Qu’est-ce qu’on met dans une assiette arc-en-ciel ?</span></a></li>
+        <li><a class="tome" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">
+          <img src="images/tome_15.webp" width="480" height="681" loading="lazy" alt="Couverture du tome 15 des Petits Curionautes : Pourquoi les carottes donnent-elles de l’énergie ?">
+          <span class="num">Tome 15</span><span class="titre">Pourquoi les carottes donnent-elles de l’énergie ?</span></a></li>
+        <li><a class="tome" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">
+          <img src="images/tome_16.webp" width="480" height="681" loading="lazy" alt="Couverture du tome 16 des Petits Curionautes : Qui veut jouer au petit chef dans la cuisine ?">
+          <span class="num">Tome 16</span><span class="titre">Qui veut jouer au petit chef dans la cuisine ?</span></a></li>
+        <li><a class="tome" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">
+          <img src="images/tome_17.webp" width="480" height="681" loading="lazy" alt="Couverture du tome 17 des Petits Curionautes : Pourquoi le têtard devient-il grenouille ?">
+          <span class="num">Tome 17</span><span class="titre">Pourquoi le têtard devient-il grenouille ?</span></a></li>
+        <li><a class="tome" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">
+          <img src="images/tome_18.webp" width="480" height="681" loading="lazy" alt="Couverture du tome 18 des Petits Curionautes : Les girafes dorment-elles debout ?">
+          <span class="num">Tome 18</span><span class="titre">Les girafes dorment-elles debout ?</span></a></li>
+    </ul>
+    <p class="centre"><a class="btn" href="https://www.etsy.com/shop/TaBonneMine?search_query=curionautes" target="_blank" rel="noopener">Voir toute la collection sur Etsy →</a></p>
+  </div>
+</section>
+
+<section id="carnet" aria-labelledby="titre-carnet">
+  <div class="wrap duo">
+    <div class="visuel"><img src="images/carnet_pepite.webp" width="760" height="950" loading="lazy" alt="Aperçu du petit carnet de Pépite : 4 jeux et coloriages à imprimer"></div>
+    <div>
+      <span class="pastille" style="background:var(--blanc)">Cadeau</span>
+      <h2 id="titre-carnet">Le petit carnet de Pépite, offert</h2>
+      <p>Envie de tester avant d'acheter&nbsp;? Recevez gratuitement par e-mail un carnet de 6 pages à imprimer, avec des jeux et des coloriages tirés des aventures des Curionautes.</p>
+      <ul class="liste">
+        <li>4 jeux et coloriages pour les 6-11 ans</li>
+        <li>Prêt à imprimer à la maison</li>
+        <li>Envoyé directement dans votre boîte mail</li>
+      </ul>
+      <!-- A REMPLACER : mettre ici l'adresse du formulaire Brevo à la place de #BREVO_FORM_URL -->
+      <a class="btn" href="#BREVO_FORM_URL">Recevoir le carnet gratuit</a>
+      <p class="petit">Votre adresse sert uniquement à vous envoyer le carnet et nos nouvelles. Désinscription en un clic.</p>
+    </div>
+  </div>
+</section>
+
+<section id="coloriages" aria-labelledby="titre-colo">
+  <div class="wrap">
+    <span class="pastille" style="background:var(--blanc)">Pour petits et grands</span>
+    <h2 id="titre-colo">Coloriages et humour</h2>
+    <p>Ta Bonne Mine, ce sont aussi des carnets de coloriage et des petites créations pleines de bonne humeur. Retrouvez-les sur notre boutique Etsy.</p>
+    <ul class="colos">
+      <li><img src="images/colo_paris.webp" width="400" height="640" loading="lazy" alt="Couverture d'un carnet de coloriage Ta Bonne Mine sur Paris"></li>
+      <li><img src="images/colo_bretagne.webp" width="400" height="640" loading="lazy" alt="Couverture d'un carnet de coloriage Ta Bonne Mine sur la Bretagne"></li>
+      <li><img src="images/colo_alpes.webp" width="400" height="533" loading="lazy" alt="Couverture d'un carnet de coloriage Ta Bonne Mine sur les Alpes"></li>
+      <li><img src="images/colo_noel.webp" width="400" height="515" loading="lazy" alt="Couverture d'un carnet de coloriage Ta Bonne Mine sur Noël"></li>
+    </ul>
+    <p class="centre"><a class="btn clair" href="https://www.etsy.com/shop/TaBonneMine" target="_blank" rel="noopener">Voir la boutique Etsy →</a></p>
+  </div>
+</section>
+
+<section id="boutiques" aria-labelledby="titre-bout">
+  <div class="wrap">
+    <h2 id="titre-bout">Nos boutiques</h2>
+    <p>Choisissez le format qui vous convient.</p>
+    <div class="boutiques">
+      <div class="boutique">
+        <h3>Etsy</h3>
+        <p>Les PDF à imprimer, à télécharger tout de suite après l'achat.</p>
+        <a class="btn" href="https://www.etsy.com/shop/TaBonneMine" target="_blank" rel="noopener">Visiter la boutique Etsy →</a>
+      </div>
+      <div class="boutique">
+        <h3>Amazon</h3>
+        <p>Les livres papier des Curionautes arrivent bientôt.</p>
+        <span class="btn off" aria-disabled="true">Bientôt disponible</span>
+      </div>
+    </div>
+    <img src="images/pepite_indication.webp" width="420" height="336" loading="lazy" alt="" style="width:150px;margin:2rem auto 0">
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <img src="images/logo.webp" width="70" height="70" alt="Logo Ta Bonne Mine">
+  <p>© 2026 Ta Bonne Mine</p>
+  <p><a href="mentions-legales.html">Mentions légales</a></p>
+</footer>
+
+</body>
+</html>
