@@ -148,3 +148,6 @@ footer .wrap{justify-content:center;gap:.4rem 2.5rem}
 .bande:hover img:nth-child(odd){transform:rotate(-4deg)}.bande:hover img:nth-child(even){transform:rotate(4deg)}
 .bleu{--f:#2947C4}.jaune-b{--f:#FBC02D;--e:var(--nuit)}.vert{--f:#2B6A49}.rose{--f:#F0A3DC;--e:var(--nuit)}
 @media(min-width:860px){.bande .wrap{display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:3rem;padding-top:1.6rem}.bande:nth-of-type(even) .objets{order:-1}.bande:nth-of-type(even) .wrap{grid-template-columns:1.15fr 1fr}.objets{height:300px;margin:0}.bande p{font-size:1.35rem}}
+/* Livre papier : même bouton partout */
+a.achat{display:inline-block;margin-top:.5rem;padding:.45rem .8rem;border:2px solid var(--nuit);border-radius:999px;background:#fff;color:var(--nuit);font:600 1rem/1.15 Fredoka,Arial,sans-serif;text-decoration:none}
+a.achat:hover,a.achat:focus-visible{background:var(--nuit);color:#fff}
