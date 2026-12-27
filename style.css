@@ -85,7 +85,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1.2rem;fon
 .regions{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem 1rem}
 .regions .c{display:block;border-radius:8px;overflow:hidden}.regions .c img{width:100%}.regions .large{grid-column:span 2}
 .regions h2{font-size:1.35rem;margin-top:.5rem}
-.regions .lien,.dessins .lien{font-size:1.05rem;margin-top:0;padding:.35rem 0}
+.regions .lien,.dessins .lien,[data-age] .lien{font-size:1.05rem;margin-top:0;padding:.35rem 0}
 .dessins{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;}
 .dessins img{width:100%;aspect-ratio:3/4;object-fit:cover;border:2px solid var(--nuit);border-radius:8px}
 /* Fiches produits */
