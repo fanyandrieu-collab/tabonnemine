@@ -151,3 +151,20 @@ footer .wrap{justify-content:center;gap:.4rem 2.5rem}
 /* Livre papier : même bouton partout */
 a.achat{display:inline-block;margin-top:.5rem;padding:.45rem .8rem;border:2px solid var(--nuit);border-radius:999px;background:#fff;color:var(--nuit);font:600 1rem/1.15 Fredoka,Arial,sans-serif;text-decoration:none}
 a.achat:hover,a.achat:focus-visible{background:var(--nuit);color:#fff}
+/* Panier */
+.mis::after{content:"\00a0✓"}
+.panier{position:fixed;right:1rem;bottom:1rem;z-index:20;box-shadow:0 0 0 4px #fff}
+.panier[hidden]{display:none}
+#caisse{border:0;padding:1.2rem;width:min(27rem,100vw);max-width:none;height:100dvh;max-height:none;margin:0 0 0 auto;background:#fff;color:var(--nuit)}
+#caisse::backdrop{background:rgba(23,46,59,.6)}
+#caisse[open]{display:flex;flex-direction:column}
+.caisse-haut{display:flex;justify-content:space-between;align-items:center}.caisse-haut h2{margin:0}
+#caisse .fermer{width:48px;height:48px;border:0;background:none;color:inherit;font:600 2.2rem/1 Fredoka,Arial,sans-serif;cursor:pointer}
+#caisse ul{list-style:none;margin:.6rem 0;padding:0;overflow-y:auto}
+#caisse li{display:grid;grid-template-columns:64px 1fr auto;gap:.8rem;align-items:center;padding:.6rem 0;border-bottom:2px solid #dfe5e8}
+#caisse li img{width:64px;height:64px;object-fit:cover;border-radius:10px}
+#caisse li b{display:block;font:600 1.05rem/1.25 Fredoka,Arial,sans-serif}
+#caisse p{margin:.7rem 0 0}#caisse .petit{font-size:.95rem;line-height:1.4}#caisse .mot{padding:.6rem .8rem;border-radius:10px;background:var(--jaune)}#caisse .mot[hidden]{display:none}
+#caisse li button,#caisse p button{min-height:44px;padding:0 .2rem;border:0;background:none;color:inherit;font:600 1rem/1.2 Fredoka,Arial,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+#payer{display:flex;width:100%}
+body:has(.panier:not([hidden])) footer{padding-bottom:6rem}
