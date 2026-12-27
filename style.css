@@ -168,3 +168,8 @@ a.achat:hover,a.achat:focus-visible{background:var(--nuit);color:#fff}
 #caisse li button,#caisse p button{min-height:44px;padding:0 .2rem;border:0;background:none;color:inherit;font:600 1rem/1.2 Fredoka,Arial,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
 #payer{display:flex;width:100%}
 body:has(.panier:not([hidden])) footer{padding-bottom:6rem}
+.ajout{display:block;margin-top:.6rem;padding:.5rem .4rem;border-radius:13px 19px 12px 21px/20px 12px 18px 13px;background:var(--jaune);color:var(--nuit);font:500 .95rem/1.25 Fredoka,Arial,sans-serif;text-align:center;text-decoration:none}
+.ajout b{display:block;font-weight:600;font-size:1.02rem}
+.ajout:hover,.ajout:focus-visible{background:var(--nuit);color:#fff}
+.ajout.mis::after{content:none}.ajout.mis b::after{content:"\00a0✓"}
+.ajout+.achat{display:block;text-align:center;padding-inline:.3rem}

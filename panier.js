@@ -16,7 +16,7 @@ const bouton = document.getElementById('panier'), d = document.getElementById('c
 function maj() {
   garde('panier', liste);
   const n = liste.length, total = prix(liste), tomes = liste.filter(tome);
-  bouton.hidden = !n; bouton.textContent = `Panier (${n}), ${euros(total)}`;
+  bouton.hidden = false; bouton.textContent = n ? `Panier (${n}), ${euros(total)}` : 'Panier';
   document.querySelectorAll('[data-k]').forEach(a => a.classList.toggle('mis', liste.includes(a.dataset.k)));
   info.textContent = mot; info.hidden = !mot;
   ul.innerHTML = liste.map(k => `<li><img src="images/${CAT[k][2]}.webp" alt=""><span><b>${CAT[k][0]}</b>PDF, ${euros(CAT[k][1])}</span><button type="button" data-ote="${k}" aria-label="Retirer ${CAT[k][0]}">Retirer</button></li>`).join('');
@@ -49,6 +49,15 @@ d.onclick = ev => {
   else if (t.id === 'payer') garde('caisse', 1);
 };
 const reprend = () => { liste = (lis('panier') || []).filter(k => CAT[k]); maj() };
-addEventListener('pageshow', reprend); addEventListener('storage', reprend);
-window.majPanier = maj; maj();
+addEventListener('pageshow', ev => { reprend(); if (ev.persisted) fraiche() }); addEventListener('storage', reprend);
+// Page gardée en mémoire par le téléphone : si le site a changé depuis, on charge la nouvelle, une seule fois par version
+async function fraiche() {
+  try {
+    const t = await (await fetch(location.pathname, { cache: 'no-cache' })).text();
+    const v = (t.match(/name="version" content="(\w+)"/) || [])[1], ici = document.querySelector('meta[name=version]')?.content;
+    if (!v || v === ici || d.open || sessionStorage.getItem('version') === v) return;
+    sessionStorage.setItem('version', v); location.replace(location.pathname + '?v=' + v + location.hash);
+  } catch {}
+}
+window.majPanier = maj; maj(); fraiche();
 })();
