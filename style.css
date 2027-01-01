@@ -173,3 +173,7 @@ body:has(.panier:not([hidden])) footer{padding-bottom:6rem}
 .ajout:hover,.ajout:focus-visible{background:var(--nuit);color:#fff}
 .ajout.mis::after{content:none}.ajout.mis b::after{content:"\00a0✓"}
 .ajout+.achat{display:block;text-align:center;padding-inline:.3rem}
+/* Chasse aux œufs */
+.etapes{margin:1rem 0 0;padding:0;list-style:none;counter-reset:n;display:grid;gap:.8rem}
+.etapes li{counter-increment:n;display:grid;grid-template-columns:2.4rem 1fr;gap:.8rem;align-items:start;font-size:1.125rem;line-height:1.45}
+.etapes li::before{content:counter(n);font:700 2.2rem/1 Fredoka,Arial,sans-serif;color:#2B6A49}
